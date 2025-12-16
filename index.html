@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piano - My Hobby</title>
+  <link rel="stylesheet" href="style.css"> <!-- Link to your CSS -->
+</head>
+<body>
+  
+<body>
+
+  <header>
+    <h1>My Hobbies</h1>
+    <nav class="navbar">
+      <div class="nav-links">
+        <a href="index.html"  class="active">Home</a>
+        <a href="painting.html">Painting</a>
+        <a href="music.html">Music</a>
+        <a href="piano.html">Piano </a>
+        <a href="series.html"> Series </a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="hero">
+    <h2><strong>Welcome to My World of Hobbies!</strong></h2>
+    <p>I love expressing creativity, relaxing with melodies, and exploring stories through colors, music, and film. Here’s a glimpse into the things that make me happy.</p>
+    <img src="fst.png" class="ser-st2">
+    <img src="must.png" class="mu-st2">
+    <img src="sf.png" class="pai-st2">
+    <img src="nst.png" class="pia-st2">
+  </section>
+
+  <img src="c.png" class="cat-sticker" alt="cat sticker">
+
+<!-- Painting -->
+<section>
+  <h2 id="painting">🎨 Painting</h2>
+  <div class="cards index-cards"> <!-- add index-cards class -->
+    <div class="card">
+      <a href="painting.html">
+        <img src="p.jpg" alt="Painting">
+      </a>
+      <p>Painting lets me express my imagination with colors and textures. It’s peaceful and helps me tell stories without words.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Listening to Music -->
+<section>
+  <h2 id="music">🎧 Listening to Music</h2>
+  <div class="cards index-cards"> <!-- add index-cards class -->
+    <div class="card">
+      <a href="music.html">
+        <img src="m.jpg" alt="Listening to Music">
+      </a>
+      <p>Music is my escape. It changes my mood, inspires me, and makes even simple moments more meaningful.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Playing Piano -->
+<section>
+  <h2 id="piano">🎹 Playing Piano</h2>
+  <div class="cards index-cards"> <!-- add index-cards class -->
+    <div class="card">
+      <a href="piano.html">
+        <img src="pp.jpg" alt="Playing Piano">
+      </a>
+      <p>Playing piano helps me focus and express emotions. Each note feels like a step into a new world of calm and creativity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Watching Series -->
+<section>
+  <h2 id="series">📺 Watching Series</h2>
+  <div class="cards index-cards"> <!-- add index-cards class -->
+    <div class="card">
+      <a href="series.html">
+        <img src="s.jpg" alt="Watching Series">
+      </a>
+      <p>I love watching series because every episode feels like a new adventure — full of emotions, stories, and lessons about life.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<img src="lst.png" class="l-st">
+  <h2 id="table2">My love</h2>
+<table>
+    <tr>
+        <th>Food</th>
+        <th>Color</th>
+        <th>Country</th>
+    </tr>
+    <tr>
+        <td>Ramen🍜</td>
+        <td>Pink🩷</td>
+        <td>China</td>
+    </tr>
+    <tr>
+        <td>Sushi🍣</td>
+        <td>Purple💜</td>
+        <td>Japan</td>
+    </tr>
+    <tr>
+        <td>Sashimi</td>
+        <td>Blue🩵</td>
+        <td>Thailand</td>
+    </tr>
+    <tr>
+        <td>xiao long bao</td>
+        <td>cream</td>
+        <td>Australia</td>
+    </tr>
+    <tr>
+        <td>noodles🍜</td>
+        <td>Brown🤎</td>
+        <td>New Zealand</td>
+    </tr>
+</table>
+
+  <!-- Contact -->
+  <section id="con">
+    <h2 id="contact">Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 My Hobbies | Created with love and creativity</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    menuToggle.addEventListener('click', () => navMenu.classList.toggle('show'));
+
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      alert('Thank you for reaching out! 🎨🎵');
+      form.reset();
+    });
+ </script>
+
+
+</body>
+</html>

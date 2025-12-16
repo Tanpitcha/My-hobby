@@ -1,0 +1,536 @@
+body {
+    margin: 0;
+    font-family: 'Delius', cursive;
+    background: #f9f6f2;
+    color: #3e2c23;
+    scroll-behavior: smooth;
+  }
+ 
+  header {
+    background: #7b5e57;
+    color: #fff8f2;
+    padding: 1em 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #fff8f2;
+    text-decoration: none;
+    margin: 0 1em;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background: #fff8f2;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+  width: 100%;
+}
+
+  #menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+  }
+
+  #painting{
+    color:rgb(212, 128, 142);
+    font-size: 45px;
+}
+
+#music{
+    color:rgb(212, 128, 142);
+    font-size: 45px;
+}
+
+#piano{
+    color:rgb(212, 128, 142);
+    font-size: 45px;
+}
+
+#series{
+    color:rgb(212, 128, 142);
+    font-size: 45px;
+}
+
+#contact{
+    color:rgb(212, 128, 142);
+    font-size: 45px;
+  }
+
+  section {
+    padding: 3em 1.5em;
+    max-width: 1000px;
+    margin: auto;
+  }
+
+.hero {
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.hero h2 {
+  font-family: 'Delius', cursive;
+  font-size: 3.5em;
+  color: #5a433c;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.hero h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #7b5e57;
+    margin: 0.5em auto 0 auto;
+    border-radius: 2px;
+}
+
+section:nth-child(even) {
+    background: #f2ebe6;
+    border-radius: 15px;
+    padding: 3em 1.5em;
+}
+
+/* --- Hero / Section Topic Titles --- */
+.hero h2, section h2 {
+  font-family: 'Delius', cursive;
+  font-weight: 700; /* slightly bolder */
+  font-size: 3em;               /* bigger and bold */
+  color: #5a433c;               /* dark brown */
+  text-align: center;
+  margin-bottom: 0.5em;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  position: relative;
+}
+
+/* Optional: subtle underline / accent */
+.hero h2::after, section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #7b5e57;          /* warm brown accent */
+  margin: 0.5em auto 0 auto;
+  border-radius: 2px;
+}
+
+/* Paragraph under topic */
+.hero p, section p {
+  font-size: 1.2em;
+  color: #3e2c23;
+  text-align: center;
+  max-width: 700px;
+  margin: 0.5em auto 2em auto;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5em;
+    margin-top: 1.5em;
+  }
+
+  .card {
+    width: 300px;
+    text-align: center;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Delius', cursive;
+    background: #fff8f2; /* remove for index-cards */
+    padding: 1em;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.6em 1.2em;
+    background: #7b5e57;
+    color: #fff8f2;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #6a4d45;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+  form {
+    max-width: 500px;
+    margin: 2em auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+  }
+
+  form input, form textarea {
+    padding: 0.8em;
+    border: 1px solid #cbbeb3;
+    border-radius: 6px;
+    background: #fff8f2;
+  }
+
+  form button {
+    background: #7b5e57;
+    color: #fff8f2;
+    border: none;
+    padding: 0.8em;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  footer {
+    text-align: center;
+    padding: 1.5em;
+    background: #7b5e57;
+    color: #fff8f2;
+    font-size: 0.95em;
+}
+  
+  table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: 2em auto;
+    background: #fff8f2;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: 'Delius', cursive;
+}
+
+th {
+    background-color: #635455;
+    color: #fff8f2;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#table2{background: #7b5e57;
+   padding:20px;
+   color: #fff8f2;
+   text-align: center;}
+
+table {
+    border-collapse: collapse;
+    width: 60%; /* ปรับขนาดตารางให้เล็กลง (จาก 100% → 60%) */
+    margin: 0 auto; /* จัดให้อยู่ตรงกลาง */
+    background: #fff8f2;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* เพิ่มเงาให้ดูโดดเด่น */
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  #table2 {
+    border-collapse: collapse;
+    width: 30%; /* ปรับขนาดตารางให้เล็กลง (จาก 100% → 60%) */
+    margin: 0 auto; /* จัดให้อยู่ตรงกลาง */
+    
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* เพิ่มเงาให้ดูโดดเด่น */
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+
+/* --- Navigation Hover + Active --- */
+nav a {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+
+/* --- Card Hover Details --- */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.index-cards .card {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* --- Button Detail --- */
+.btn {
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #6a4d45;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* --- Section Detail Background --- */
+section:nth-child(even) {
+  background: #f2ebe6;
+  border-radius: 15px;
+  padding: 3em 1.5em;
+}
+
+/* --- Soft Divider --- */
+section {
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* --- Table polish --- */
+table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#table2 {
+  border-collapse: collapse;
+  width: 23%;             /* keeps the table small and centered */
+  margin: 4em auto 0 auto; /* added top margin to push table down */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* soft shadow */
+  border-radius: 20px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.pia-st2 {
+  position: absolute;
+  left: -70px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 10px;
+  width: 170px;
+  opacity: 1;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+.ser-st2 {
+  position: absolute;
+  left: -70px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 150px;
+  width: 150px;
+  opacity: 0.9;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+.mu-st2 {
+  position: absolute;
+  right: -50px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 150px;
+  width: 150px;
+  opacity: 1;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+.pai-st2 {
+  position: absolute;
+  right: -50px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 30px;
+  width: 130px;
+  opacity: 1;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+
+
+
+.piano-sticker {
+  position: fixed;
+  bottom: 40px;       /* ตำแหน่งสูง-ต่ำ */
+  right: 30px;        /* จัดไว้ขวา */
+  width: 120px;       /* ขนาดสติกเกอร์ */
+  opacity: 0.9;      /* ให้จางๆ มินิมอล */
+  pointer-events: none; /* ไม่รบกวนการกดปุ่ม */
+  z-index: 10;
+}
+
+.piano-sticker.small {
+  bottom: 200px;      
+  right: 20px;
+  width: 80px;
+  opacity: 0.9;       /* อันเล็กให้จางกว่า */
+}
+
+.pia-st {
+  position: absolute;
+  right: -50px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 20px;
+  width: 190px;
+  opacity: 1;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+
+
+.painting-sticker {
+  position: fixed;
+  bottom: 40px;       /* ตำแหน่งสูง-ต่ำ */
+  right: 30px;        /* จัดไว้ขวา */
+  width: 120px;       /* ขนาดสติกเกอร์ */
+  opacity: 0.8;      /* ให้จางๆ มินิมอล */
+  pointer-events: none; /* ไม่รบกวนการกดปุ่ม */
+  z-index: 10;
+}
+
+.painting-sticker.small {
+  bottom: 200px;      
+  right: 20px;
+  width: 80px;
+  opacity: 1;       /* อันเล็กให้จางกว่า */
+}
+
+.hero {
+  position: relative;
+}
+
+.pai-st {
+  position: absolute;
+  right: -30px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 20px;
+  width: 120px;
+  opacity: 0.9;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+
+
+
+.music-sticker {
+  position: fixed;
+  bottom: 40px;       /* ตำแหน่งสูง-ต่ำ */
+  right: 30px;        /* จัดไว้ขวา */
+  width: 120px;       /* ขนาดสติกเกอร์ */
+  opacity: 0.9;      /* ให้จางๆ มินิมอล */
+  pointer-events: none; /* ไม่รบกวนการกดปุ่ม */
+  z-index: 10;
+}
+
+.music-sticker.small {
+  bottom: 200px;      
+  right: 20px;
+  width: 80px;
+  opacity: 0.9;       /* อันเล็กให้จางกว่า */
+}
+
+.mu-st {
+  position: absolute;
+  right: -40px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 40px;
+  width: 180px;
+  opacity: 0.7 ;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+
+.series-sticker {
+  position: fixed;
+  bottom: 40px;       /* ตำแหน่งสูง-ต่ำ */
+  right: 30px;        /* จัดไว้ขวา */
+  width: 120px;       /* ขนาดสติกเกอร์ */
+  opacity: 0.9;      /* ให้จางๆ มินิมอล */
+  pointer-events: none; /* ไม่รบกวนการกดปุ่ม */
+  z-index: 10;
+}
+
+.series-sticker.small {
+  bottom: 200px;      
+  right: 20px;
+  width: 80px;
+  opacity: 0.9;       /* อันเล็กให้จางกว่า */
+}
+
+.ser-st {
+  position: absolute;
+  right: -20px;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 60px;
+  width: 130px;
+  opacity: 0.7 ;
+  transform: rotate(-5deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+
+.l-st {
+  position: absolute;
+  right:36%;    /* รูปจะยื่นออกมาข้างๆ hero */
+  top: 3210px;
+  width: 130px;
+  opacity: 1;
+  transform: rotate(-1deg); /* ทำให้ดูน่ารักเหมือนสติกเกอร์ */
+}
+
+.cat-sticker {
+  position: fixed;
+  bottom: 40px;       /* ตำแหน่งสูง-ต่ำ */
+  right: -80px;        /* จัดไว้ขวา */
+  width:300px;       /* ขนาดสติกเกอร์ */
+  opacity: 1;      /* ให้จางๆ มินิมอล */
+  pointer-events: none; /* ไม่รบกวนการกดปุ่ม */
+  z-index: 10;
+  transform: rotate(-90deg);
+}
+
+@media (max-width: 700px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #7b5e57;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        width: 90%;
+    }
+}
